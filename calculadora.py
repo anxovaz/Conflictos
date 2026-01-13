@@ -4,6 +4,7 @@ def calculadora():
 
     #Calcular resultado
     resultado = a / b
+    resultado = a - b
 
     print(str(resultado))
 
